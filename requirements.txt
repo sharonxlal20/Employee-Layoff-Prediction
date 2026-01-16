@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tensorflow
+fastapi
+uvicorn
+streamlit
+shap
+joblib
+jupyter
